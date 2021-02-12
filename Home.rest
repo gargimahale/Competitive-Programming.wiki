@@ -1,8 +1,0 @@
-## To-Do
-
-1. Probability, Randomization
-2. Bit Manipulation
-3. Math
-4. Union Find
-5. TRIE
-6. DP in graphs
